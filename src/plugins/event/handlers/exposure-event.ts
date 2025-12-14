@@ -128,9 +128,9 @@ export function initExposureEvent(handler: ExposureEventHandler): () => void {
   // 监听滚动和调整窗口大小事件，重新检查曝光元素
   const checkExposures = () => {
     document.querySelectorAll(EXPOSURE_SELECTOR).forEach((element) => {
-      if (!exposedElements.has(element)) {
-        observer?.observe(element);
-      }
+      // if (!exposedElements.has(element)) {
+      observer?.observe(element);
+      // }
     });
   };
 
