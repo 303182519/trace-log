@@ -75,7 +75,7 @@ export interface ErrorInfo {
   /**
    * 用户代理信息
    */
-  userAgent: string;
+  // userAgent: string;
 
   /**
    * 详细信息

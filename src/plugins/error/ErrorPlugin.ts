@@ -228,7 +228,7 @@ export class ErrorPlugin extends AbstractPlugin {
       stack,
       time: Date.now(),
       pageInfo,
-      userAgent: navigator.userAgent,
+      // userAgent: navigator.userAgent,
       detail: {
         ...detail,
         ...metadata,

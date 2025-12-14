@@ -14,11 +14,11 @@
   },
   "formatter": {
     "indentStyle": "space",
-    "lineWidth": 50
+    "lineWidth": 100
   },
   "javascript": {
     "formatter": {
-      "quoteStyle": "double"
+      "quoteStyle": "single"
     }
   },
   "css": {
